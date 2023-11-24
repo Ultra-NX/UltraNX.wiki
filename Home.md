@@ -15,8 +15,5 @@
     - Раздел посвященный Сердцу Ультры - Ultra Tuner. Подробное описание всех возможностей и настроек.
 
 - **[Проблемы и их решения](https://github.com/Ultra-NX/Ultra/wiki/Problems-RU):**
-
-- **[FAQ - вопросы и ответы](https://github.com/Ultra-NX/Ultra/wiki/FAQ-RU):**
-
-
+    - Если у вас возникла проблема - вам сюда.
 

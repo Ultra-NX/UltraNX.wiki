@@ -5,11 +5,11 @@
 # RUS
 ## Содержание 
 
-- **[Бэкап и Эмунанд](https://github.com/Ultra-NX/Ultra/wiki/Backup-RU):** Раздел о создании/восстановлении бэкапов, а так же о создании/восстановлении эмунанда.
+- **[Бэкапы и Эмунанд](https://github.com/Ultra-NX/Ultra/wiki/Backup-RU):** Раздел о создании/восстановлении бэкапов, а так же о создании/восстановлении эмунанда.
 
-- **[Установка Ultra](https://github.com/Ultra-NX/Ultra/wiki/Installing-RU):**
+- **[Установка и Обновление Ultra](https://github.com/Ultra-NX/Ultra/wiki/Installing-RU):** Раздел содержащий разные способы установки и обновления Ultra.
 
-- **[Использование](https://github.com/Ultra-NX/Ultra/wiki/Usage-RU):**
+- **[Использование: Особенности и Разгон](https://github.com/Ultra-NX/Ultra/wiki/Usage-RU):**
 
 - **[Проблемы и их решения](https://github.com/Ultra-NX/Ultra/wiki/Problems-RU):**
 

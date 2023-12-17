@@ -107,7 +107,7 @@ Ultra поставляется с пакетом разгона OC-Suite, и т�
 
 #### Тюнинг
 
-Если вам не хватает разгона предоставляемого в Ultra по умолчанию, вы можете изменить пресет разгона с помощью [Ultra Tuner][Ultra Tuner](https://github.com/Ultra-NX/Ultra/wiki/Tuner-RU).
+Если вам не хватает разгона предоставляемого в Ultra по умолчанию, вы можете изменить пресет разгона с помощью [Ultra Tuner](https://github.com/Ultra-NX/Ultra/wiki/Tuner-RU).
 
 
 ### Подсказки Разгона

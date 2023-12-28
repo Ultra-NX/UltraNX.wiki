@@ -8,8 +8,11 @@
 - **[Установка и Обновление Ultra](https://github.com/Ultra-NX/Ultra/wiki/Installing-RU):**
     - Раздел содержащий разные способы установки и обновления Ultra.
 
-- **[Использование: Особенности и Разгон](https://github.com/Ultra-NX/Ultra/wiki/Usage-RU):**
+- **[Использование: Особенности и Разгон игр](https://github.com/Ultra-NX/Ultra/wiki/Usage-RU):**
     - Раздел с описанием разных функций Ультры, а так же с инструкцией по разгону.
+
+- **[Настройки разгона: Частоты, Вольтажи и Тайминги](https://github.com/Ultra-NX/Ultra/wiki/Overclock-RU):**
+    - Раздел с инструкцией по побору оптимального разгона консоли, от "А" до "Я".
 
 - **[Ultra Tuner и Updater](https://github.com/Ultra-NX/Ultra/wiki/Tuner-RU):**
     - Раздел посвященный Сердцу Ультры - Ultra Tuner. Подробное описание всех возможностей и настроек.

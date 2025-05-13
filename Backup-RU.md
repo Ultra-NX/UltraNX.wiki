@@ -232,17 +232,16 @@
 1. Скачиваем на компьютер [NxNandManager](https://gbatemp.net/download/nxnandmanager.39123/)
 1. Запускаем программу - импортируем ваши [ключи](#Бэкап-ключей) в пункте `Options` > `Configure keyset`.
    * Если вы делаете все с подключенной сд картой к компьютеру - можно взять ключи по пути **/switch/prod.keys** (если вы предварительно их сняли).
-   
-![](https://github.com/Ultra-NX/Ultra/wiki/img/NxNandManager-Keys.jpg)
+   ![](https://github.com/Ultra-NX/Ultra/wiki/img/NxNandManager-Keys.jpg)
 1. Далее открываем нанд:
    1. Если вы подключили сд карту к пк, можно напрямую открыть ваш эмунанд. Если у вас файловый эмунанд, то нажимаем `File` > `Open file`, и на сд карте по пути /emumm/SD00(BK00,HB00) находим и выбираем файл "00".
    1. Если у вас эмунанд на разделе - `File` > `Open drive`, выбираем сд карту. При подключении через картридер она будет называться **Storage device USB Mass**, при подключении через Hekate - **SD RAW hekate**.
       * Если у вас не отображается ваш эмунанд на разделе, то сделайте бэкап эмунанда и доставайте сейвы из бэкапа.
    1. Если вы открываете бэкап эмунанда/сиснанда, то достаточно найти файл rawnand.bin.00 и открыть его через `File` > `Open file`.
 1. После открытия нанда мы видим список разделов в нем. Выбираем `User` > Папку с лупой.
-![](https://github.com/Ultra-NX/Ultra/wiki/img/NxNandManager-User.jpg)
+   ![](https://github.com/Ultra-NX/Ultra/wiki/img/NxNandManager-User.jpg)
 1. Мы видим список сохранений. Выделяем нужные левой кнопкой мыши, потом правая кнопка мыши > `Save as`, и сохраняем в удобное для вас место. Если хотим сохранить сразу все - `ctrl + a`, и уже после `Save as`.
-![](https://github.com/Ultra-NX/Ultra/wiki/img/NxNandManager-Saves.jpg)
+   ![](https://github.com/Ultra-NX/Ultra/wiki/img/NxNandManager-Saves.jpg)
 
 Сохранения полученные через NxNandManager можно так же без проблем восстановить через DBI - поместите полученные файлы сохранений в папку **/DBIsaves** на сд карте, и восстановите через DBI
 
